@@ -47,7 +47,7 @@ def _nyq_to_hz(frequencies, nyq):
 
 
 def design_edges(frequencies, nyq, mode):
-    """Design filter edges.
+    r"""Design filter edges.
 
     Args:
         frequencies (list): Transition frequencies in Hz.
