@@ -18,7 +18,7 @@ class Discretize(Node):
         super().__init__()
 
         if default is None:
-            default = np.NaN
+            default = np.nan
         default = default
         self._default = default
         self._range = range

@@ -103,8 +103,8 @@ class LocalDetect(Node):
     def _reset_states(self):
 
         """Reset peak detection internal state."""
-        self._mxv = -np.Inf  # local max value
-        self._mnv = np.Inf  # local min value
+        self._mxv = -np.inf  # local max value
+        self._mnv = np.inf  # local min value
         self._mxt = None  # local max time
         self._mnt = None  # local min time
         self._lfm = True  # look for max

@@ -22,7 +22,7 @@ class Discretize(Node):
     def __init__(self, range, default=None):
 
         super().__init__()
-        self._default = default or np.NaN
+        self._default = default or np.nan
         self._range = range
         for k, range_values in self._range.items():
             for v in range_values:
@@ -102,7 +102,7 @@ class ECGQuality(Window):
             try:
                 df = ecg_process(X, sampling_rate=self._rate, hrv_features=None)["df"]
                 avg_rate = df["Heart_Rate"].dropna().mean()
-                if avg_rate == np.NaN:
+                if avg_rate == np.nan:
                     avg_quality = 0.0
                 else:
                     avg_quality = df["ECG_Signal_Quality"].dropna().median()
